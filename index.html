@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清邁 9/3–9/8 行程｜清邁623</title>
+<style>
+:root {
+  --bg:#f7f3ec;
+  --paper:#fffdf8;
+  --ink:#24302f;
+  --muted:#6b756f;
+  --line:#e4ddd1;
+  --accent:#8a5a35;
+  --accent-2:#2f6f73;
+  --must:#b0413e;
+  --soft:#efe7da;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--accent-2);text-decoration:none;border-bottom:1px dotted rgba(47,111,115,.45)}
+a:hover{border-bottom-style:solid}
+.hero{padding:42px 22px 28px;background:linear-gradient(135deg,#efe2ce,#f9f4ea);border-bottom:1px solid var(--line)}
+.wrap{max-width:1120px;margin:0 auto}
+h1{margin:0 0 10px;font-size:34px;letter-spacing:.02em}
+.subtitle{font-size:16px;color:var(--muted);max-width:900px}
+.notice{margin-top:18px;background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:#4d5751}
+.grid{display:grid;gap:16px}
+.summary{grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 0}
+.summary-card,.day-card,.place-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px rgba(80,55,30,.05)}
+.summary-card{padding:16px}
+.summary-card h3{margin:0 0 6px;font-size:16px;color:var(--accent)}
+.summary-card p{margin:0;color:var(--muted)}
+main{padding:24px 22px 56px}
+.section-title{font-size:24px;margin:30px 0 14px}
+small{color:var(--muted)}
+.badge{display:inline-block;border-radius:999px;padding:2px 8px;font-size:12px;font-weight:700;vertical-align:middle}
+.badge.must{background:var(--must);color:white}
+.badge.note{background:#e7efe9;color:#2d6750}
+.day-card{padding:22px;margin:22px 0}
+.day-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:16px;align-items:start;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:14px}
+.day-head h2{margin:0;font-size:23px}
+.base{margin:6px 0 0;color:var(--muted)}
+.route-logic{background:var(--soft);border-radius:14px;padding:12px 14px;color:#51453c}
+h3{margin:16px 0 10px;color:var(--accent)}
+.schedule{width:100%;border-collapse:separate;border-spacing:0 10px}
+.schedule tr{background:#fff;border-radius:14px}
+.schedule td{vertical-align:top;padding:14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.schedule td:first-child{border-left:1px solid var(--line);border-radius:14px 0 0 14px;width:140px}
+.schedule td:last-child{border-right:1px solid var(--line);border-radius:0 14px 14px 0}
+.time{font-weight:800;color:var(--accent);white-space:nowrap}
+.event-title{font-weight:800;font-size:16px;margin-bottom:3px}
+.event-places{margin-bottom:8px}
+.place{font-weight:700}
+.accommodation{color:var(--accent)}
+.links{font-size:13px;margin-left:4px}
+.descs p{margin:4px 0;color:#37423d}
+.travel{margin-top:8px;color:var(--muted);font-size:14px}
+.alts{display:grid;gap:8px}
+.alt{display:grid;grid-template-columns:110px 1fr;gap:12px;background:#fbf8f1;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.alt strong{color:var(--accent)}
+.place-index{grid-template-columns:repeat(2,minmax(0,1fr))}
+.place-card{padding:14px}
+.place-card h4{margin:0 0 8px;font-size:16px}
+.place-card p{margin:0 0 6px;color:#3b4540}
+.footer{padding:24px 22px 44px;color:var(--muted);border-top:1px solid var(--line)}
+.warn{color:#7a4a26}
+@media(max-width:800px){
+  .summary,.place-index,.day-head{grid-template-columns:1fr}
+  .schedule td:first-child{width:100px}
+  .alt{grid-template-columns:1fr}
+  h1{font-size:28px}
+}
+@media print{
+  body{background:white}
+  .hero,main,.footer{padding-left:0;padding-right:0}
+  .day-card,.summary-card,.place-card{box-shadow:none;break-inside:avoid}
+  a{color:inherit;border-bottom:none}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>清邁 9/3–9/8 行程規劃｜清邁623</h1>
+    <p class="subtitle">依住宿位置與 MD 地點資料整理。9/3–9/5 住 Moose Hotel Nimman；9/5–9/8 住舊城區 Airbnb「舊城區5臥室私人泳池別墅」。這版給家人閱讀，重點放在每天主要行程、分時段備選與地點特色。</p>
+    <div class="notice">
+      <strong>行程說明：</strong>主要行程以順路、親子節奏與住宿切換為優先；備選行程依上午、下午、晚上分段列出。交通時間為規劃用估算，實際出發前可再用 Google Maps 確認。
+    </div>
+    <div class="grid summary">
+      <div class="summary-card"><h3>住宿 1</h3><p><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Moose%20Hotel%20Nimman%20Chiang%20Mai" target="_blank">Moose Hotel Nimman</a><br>9/3–9/5，尼曼區。</p></div>
+      <div class="summary-card"><h3>住宿 2</h3><p><span class="place accommodation">舊城區5臥室私人泳池別墅</span> <span class="links"><a href="https://www.airbnb.com.tw/rooms/647625447542645222?unique_share_id=0a16e10e-2e6b-48d4-974e-bdcc157998d0&amp;viralityEntryPoint=1&amp;s=76&amp;source_impression_id=p3_1782222463_P3nkwdLTST-PYQ8G" target="_blank">Airbnb</a> / <a href="https://www.google.com/maps/place/18%C2%B047&#x27;42.4%22N+98%C2%B059&#x27;21.6%22E/@18.7951201,98.9867624,17z/data=!3m1!4b1!4m4!3m3!8m2!3d18.7951201!4d98.9893373!18m1!1e1?entry=ttu&amp;g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">地圖</a></span><br>9/5–9/8，舊城北側座標。</p></div>
+      <div class="summary-card"><h3>親子與家人亮點</h3><p>9/4 清邁夜間動物園；9/5 Tiger Kingdom；9/6 週日夜市；9/7 米其林泰菜。</p></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+
+  <h2 class="section-title">每日主要行程與分時段備選</h2>
+  
+    <section class="day-card" id="day-9-3">
+      <div class="day-head">
+        <div>
+          <h2>9/3（四）｜抵達日：尼曼區低壓力展開</h2>
+          <p class="base">住宿據點：<a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Moose%20Hotel%20Nimman%20Chiang%20Mai" target="_blank">Moose Hotel Nimman</a></p>
+        </div>
+        <div class="route-logic">第一天避免跨區移動，先完成尼曼區採買、晚餐與輕量按摩。Bath&amp;Bloom 是必去，安排在同區最有效率。</div>
+      </div>
+      <h3>主要行程</h3>
+      <table class="schedule"><tbody>
+    <tr>
+      <td class="time">14:30–15:30</td>
+      <td>
+        <div class="event-title">入住與整理行李 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Moose%20Hotel%20Nimman%20Chiang%20Mai" target="_blank">Moose Hotel Nimman</a></div>
+        <div class="descs"><p><strong>Moose Hotel Nimman</strong>：尼曼區住宿據點，適合銜接 MAYA、尼曼一號、咖啡店、按摩與晚餐；前兩晚以此為放射狀移動中心。</p></div>
+        <div class="travel">移動：機場或車站 → 飯店約 10–20 分鐘，視抵達點與車流而定。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">16:00–17:00</td>
+      <td>
+        <div class="event-title">必去採買：茉莉精油與香氛用品 <span class="badge must">必去</span></div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Bath%26Bloom%20Maya%20Lifestyle%20Shopping%20Center%20Chiang%20Mai" target="_blank">Bath&amp;Bloom Maya Lifestyle Shopping Center</a></div>
+        <div class="descs"><p><strong>Bath&amp;Bloom Maya Lifestyle Shopping Center</strong>：香氛與身體保養品採買點；清單明確標示「我要買茉莉精油、必去」，安排在入住尼曼區後最順路。</p></div>
+        <div class="travel">移動：Moose → MAYA 約 5–10 分鐘車程或短程步行/叫車。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">17:10–18:10</td>
+      <td>
+        <div class="event-title">尼曼一號與周邊散步 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%BC%E6%9B%BC%E4%B8%80%E8%99%9F%20Chiang%20Mai" target="_blank">尼曼一號</a></div>
+        <div class="descs"><p><strong>尼曼一號</strong>：尼曼區商場與開放式街區，可串連餐廳、拍照、飲料、逛街；適合作為剛抵達時的低壓力行程。</p></div>
+        <div class="travel">移動：MAYA → 尼曼一號約 5–10 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">18:20–19:40</td>
+      <td>
+        <div class="event-title">尼曼區晚餐 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=GINGER%20FARM%20kitchen%20at%20ONENIMMAN%20Chiangmai%20Chiang%20Mai" target="_blank">GINGER FARM kitchen at ONENIMMAN Chiangmai</a></div>
+        <div class="descs"><p><strong>GINGER FARM kitchen at ONENIMMAN Chiangmai</strong>：位於尼曼一號的泰式餐廳，適合第一天不用遠距離移動，並把用餐與商圈散步合併。</p></div>
+        <div class="travel">移動：同區步行或短程叫車。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">20:00–21:00</td>
+      <td>
+        <div class="event-title">旅途後放鬆 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Relax%20Express%20Chiang%20Mai" target="_blank">Relax Express</a></div>
+        <div class="descs"><p><strong>Relax Express</strong>：尼曼區高評分按摩點，適合抵達日或長途移動後安排足部放鬆，不建議放在正式 Spa 同一天。</p></div>
+        <div class="travel">移動：尼曼區內短程移動。</div>
+      </td>
+    </tr></tbody></table>
+      <h3>分時段備選行程</h3>
+      <div class="alts"><div class="alt"><strong>上午 / 早到</strong><span>Kuakai Nimman、烤山尼曼 泰北咖哩麵：都在尼曼活動圈內，適合作為抵達後第一餐。</span></div>
+<div class="alt"><strong>下午</strong><span>Herb Basics：若 Bath&amp;Bloom 商品不齊，可追加精油與芳療用品採買。</span></div>
+<div class="alt"><strong>晚上</strong><span>The North Gate Jazz Co-Op：若沒有小孩同行或小孩體力尚可，可從尼曼叫車到北門聽現場爵士。</span></div></div>
+    </section>
+    <section class="day-card" id="day-9-4">
+      <div class="day-head">
+        <div>
+          <h2>9/4（五）｜西側文創、景觀咖啡與清邁夜間動物園</h2>
+          <p class="base">住宿據點：<a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Moose%20Hotel%20Nimman%20Chiang%20Mai" target="_blank">Moose Hotel Nimman</a></p>
+        </div>
+        <div class="route-logic">仍以尼曼為據點，白天走西側文創、景觀咖啡與親子放電，晚上安排清邁夜間動物園。白天節奏刻意留鬆，避免晚上體力不足。</div>
+      </div>
+      <h3>主要行程</h3>
+      <table class="schedule"><tbody>
+    <tr>
+      <td class="time">09:30–11:00</td>
+      <td>
+        <div class="event-title">文創聚落慢逛 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Baan%20Kang%20Wat%20Chiang%20Mai" target="_blank">Baan Kang Wat</a></div>
+        <div class="descs"><p><strong>Baan Kang Wat</strong>：手作工藝、設計小店與文創聚落，適合慢逛、拍照與看工作室；比單純商場更有清邁文創感。</p></div>
+        <div class="travel">移動：Moose → Baan Kang Wat 約 15–25 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">11:10–12:00</td>
+      <td>
+        <div class="event-title">湖畔咖啡與休息 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=No.39%20Cafe%20Chiang%20Mai" target="_blank">No.39 Cafe</a></div>
+        <div class="descs"><p><strong>No.39 Cafe</strong>：湖畔與森林感景觀咖啡，適合在西側文創行程中當休息點；重點是環境與拍照，不是以餐食品質為核心。</p></div>
+        <div class="travel">移動：Baan Kang Wat → No.39 Cafe 約 5–10 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">12:15–13:30</td>
+      <td>
+        <div class="event-title">庭園型午餐 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Chom%20Cafe%20and%20Restaurant%20Chiang%20Mai" target="_blank">Chom Cafe and Restaurant</a></div>
+        <div class="descs"><p><strong>Chom Cafe and Restaurant</strong>：庭園造景型餐廳，可把午餐、拍照、親子休息整合在一起；適合西南側行程。</p></div>
+        <div class="travel">移動：No.39 Cafe → Chom Cafe 約 15–25 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">14:00–15:40</td>
+      <td>
+        <div class="event-title">孩子放電 / 大人休息 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Wooden%20Ville%20Kids%20Caf%C3%A9%20Chiang%20Mai" target="_blank">Wooden Ville Kids Café</a></div>
+        <div class="descs"><p><strong>Wooden Ville Kids Café</strong>：兒童咖啡廳，適合讓小孩放電，降低大人連續逛店的疲勞；可用來替代較靜態的咖啡行程。</p></div>
+        <div class="travel">移動：Chom Cafe → 親子咖啡約 15–30 分鐘，依實際店點與車流調整。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">16:00–17:20</td>
+      <td>
+        <div class="event-title">回飯店休息與準備晚上行程 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Moose%20Hotel%20Nimman%20Chiang%20Mai" target="_blank">Moose Hotel Nimman</a></div>
+        <div class="descs"><p><strong>Moose Hotel Nimman</strong>：晚間要去動物園，下午先回飯店補水、換衣服、讓小孩短暫休息，比直接一路玩到晚上穩定。</p></div>
+        <div class="travel">移動：親子咖啡 → Moose 約 20–35 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">17:30–18:10</td>
+      <td>
+        <div class="event-title">尼曼區簡單早晚餐 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%83%A4%E5%B1%B1%E5%B0%BC%E6%9B%BC%20%E6%B3%B0%E5%8C%97%E5%92%96%E5%93%A9%E9%BA%B5%20Chiang%20Mai" target="_blank">烤山尼曼 泰北咖哩麵</a></div>
+        <div class="descs"><p><strong>烤山尼曼 泰北咖哩麵</strong>：尼曼區泰北咖哩麵選項，可讓第一天或離開尼曼前補上清邁代表性麵食；這天適合簡單吃，不拖到動物園入場時間。</p></div>
+        <div class="travel">移動：飯店 → 餐廳約 5–15 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">18:40–21:00</td>
+      <td>
+        <div class="event-title">清邁夜間動物園 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%85%E9%82%81%E5%A4%9C%E9%96%93%E5%8B%95%E7%89%A9%E5%9C%92%20Chiang%20Mai" target="_blank">清邁夜間動物園</a></div>
+        <div class="descs"><p><strong>清邁夜間動物園</strong>：夜間動物觀賞型親子景點，可搭配遊園車與動物展示，對小孩比一般逛街更有記憶點；建議把晚餐提前，避免入場後孩子餓或累。</p></div>
+        <div class="travel">移動：尼曼 → 清邁夜間動物園約 25–40 分鐘；結束後直接叫車回 Moose。</div>
+      </td>
+    </tr></tbody></table>
+      <h3>分時段備選行程</h3>
+      <div class="alts"><div class="alt"><strong>上午</strong><span>若 Baan Kang Wat 店家開得較晚，可改先 No.39 Cafe，11:00 後再進文創聚落。</span></div>
+<div class="alt"><strong>下午</strong><span>Lenmaii Playground &amp; Cafe：若 Wooden Ville 不順路或客滿，改用另一個親子咖啡廳。</span></div>
+<div class="alt"><strong>晚上</strong><span>若孩子下午已明顯疲累，夜間動物園可縮短停留，或改成尼曼一號簡單散步後回飯店。</span></div></div>
+    </section>
+    <section class="day-card" id="day-9-5">
+      <div class="day-head">
+        <div>
+          <h2>9/5（六）｜Tiger Kingdom、換住宿、北門甜點</h2>
+          <p class="base">住宿據點：<span class="place accommodation">舊城區5臥室私人泳池別墅</span> <span class="links"><a href="https://www.airbnb.com.tw/rooms/647625447542645222?unique_share_id=0a16e10e-2e6b-48d4-974e-bdcc157998d0&amp;viralityEntryPoint=1&amp;s=76&amp;source_impression_id=p3_1782222463_P3nkwdLTST-PYQ8G" target="_blank">Airbnb</a> / <a href="https://www.google.com/maps/place/18%C2%B047&#x27;42.4%22N+98%C2%B059&#x27;21.6%22E/@18.7951201,98.9867624,17z/data=!3m1!4b1!4m4!3m3!8m2!3d18.7951201!4d98.9893373!18m1!1e1?entry=ttu&amp;g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">地圖</a></span></p>
+        </div>
+        <div class="route-logic">上午先安排 Tiger Kingdom，午餐後從尼曼轉移到舊城 Airbnb。下午不要排太硬，晚上完成 Roti Pa Dae，保留回住宿休息彈性。</div>
+      </div>
+      <h3>主要行程</h3>
+      <table class="schedule"><tbody>
+    <tr>
+      <td class="time">08:30–09:20</td>
+      <td>
+        <div class="event-title">退房前整理與簡單早餐 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Moose%20Hotel%20Nimman%20Chiang%20Mai" target="_blank">Moose Hotel Nimman</a></div>
+        <div class="descs"><p><strong>Moose Hotel Nimman</strong>：今天要換住宿，早上先整理行李、寄放或帶上車，避免從老虎王國回來後再重複整理。</p></div>
+        <div class="travel">移動：飯店內整理；可先叫好車或確認包車時間。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">10:00–12:00</td>
+      <td>
+        <div class="event-title">Tiger Kingdom 老虎王國 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Tiger%20Kingdom%20Chiang%20Mai" target="_blank">Tiger Kingdom</a></div>
+        <div class="descs"><p><strong>Tiger Kingdom</strong>：以老虎觀察與近距離互動為主的景點，對小孩和家人有明確記憶點；建議停留 1.5–2 小時，現場依年齡、身高與園區規定選擇適合方案。</p></div>
+        <div class="travel">移動：Moose → Tiger Kingdom 約 30–45 分鐘；結束後回市區午餐。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">12:30–13:30</td>
+      <td>
+        <div class="event-title">離開尼曼前的代表性午餐 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Khao%20Soi%20Maesai%20Chiang%20Mai" target="_blank">Khao Soi Maesai</a></div>
+        <div class="descs"><p><strong>Khao Soi Maesai</strong>：清邁咖哩麵名店，適合在尼曼轉移到舊城前補上在地麵食；重點是地方代表性與高評論量。</p></div>
+        <div class="travel">移動：Tiger Kingdom → Khao Soi Maesai 約 25–40 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">14:00–15:00</td>
+      <td>
+        <div class="event-title">移動到 Airbnb / 放行李 </div>
+        <div class="event-places"><span class="place accommodation">舊城區5臥室私人泳池別墅</span> <span class="links"><a href="https://www.airbnb.com.tw/rooms/647625447542645222?unique_share_id=0a16e10e-2e6b-48d4-974e-bdcc157998d0&amp;viralityEntryPoint=1&amp;s=76&amp;source_impression_id=p3_1782222463_P3nkwdLTST-PYQ8G" target="_blank">Airbnb</a> / <a href="https://www.google.com/maps/place/18%C2%B047&#x27;42.4%22N+98%C2%B059&#x27;21.6%22E/@18.7951201,98.9867624,17z/data=!3m1!4b1!4m4!3m3!8m2!3d18.7951201!4d98.9893373!18m1!1e1?entry=ttu&amp;g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">地圖</a></span></div>
+        <div class="descs"><p><strong>舊城區5臥室私人泳池別墅</strong>：9/5–9/8 住宿據點；文字檔提供 Airbnb 連結與舊城北側座標，適合銜接古城、北門、週日夜市與老城按摩行程。</p></div>
+        <div class="travel">移動：午餐點 → 舊城北側 Airbnb 約 15–30 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">15:30–17:00</td>
+      <td>
+        <div class="event-title">老市場與工藝採買 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%93%A6%E8%90%BD%E8%90%BD%E5%B8%82%E5%A0%B4%20Chiang%20Mai" target="_blank">瓦落落市場</a>、<a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%AB%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%9C%E0%B8%B6%E0%B9%89%E0%B8%87%20%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B9%88%E0%B8%AD%E0%B8%A2%20Chiang%20Mai" target="_blank">หวายน้ำผึ้ง ช้างม่อย</a></div>
+        <div class="descs"><p><strong>瓦落落市場</strong>：老城東側在地市場，可看伴手禮、乾貨、花市與日常採買；適合想看城市生活而非只逛觀光商場。</p><p><strong>หวายน้ำผึ้ง ช้างม่อย</strong>：藤編家具與工藝品店，適合與瓦落落市場、昌莫伊區串成採買路線；重點是材料與工藝風格。</p></div>
+        <div class="travel">移動：Airbnb → 瓦落落市場約 10–20 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">18:30–19:10</td>
+      <td>
+        <div class="event-title">必去甜點短停 <span class="badge must">必去</span></div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Roti%20Pa%20Dae%20Chiang%20Mai" target="_blank">Roti Pa Dae</a></div>
+        <div class="descs"><p><strong>Roti Pa Dae</strong>：香蕉煎餅與街邊甜點型小吃，適合排在晚餐後或市集散步後作為短停；清單標示必去。</p></div>
+        <div class="travel">移動：晚餐後或市場後叫車前往，安排短停即可。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">20:00–21:30</td>
+      <td>
+        <div class="event-title">北門散步或爵士音樂短停 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=The%20North%20Gate%20Jazz%20Co-Op%20Chiang%20Mai" target="_blank">The North Gate Jazz Co-Op</a></div>
+        <div class="descs"><p><strong>The North Gate Jazz Co-Op</strong>：北門爵士現場音樂空間，適合大人晚上短暫體驗清邁夜生活；若孩子已累則直接回住宿。</p></div>
+        <div class="travel">移動：Roti Pa Dae → 北門約 10–20 分鐘，若孩子疲累則直接回 Airbnb。</div>
+      </td>
+    </tr></tbody></table>
+      <h3>分時段備選行程</h3>
+      <div class="alts"><div class="alt"><strong>上午</strong><span>Jing Jai Market 或 Coconut Market：若不想安排 Tiger Kingdom，可改成週末早上市集；兩個市集擇一即可。</span></div>
+<div class="alt"><strong>下午</strong><span>Airbnb 泳池休息：換住宿日最容易疲累，若孩子狀態差，直接跳過瓦落落市場。</span></div>
+<div class="alt"><strong>晚上</strong><span>Nai To Congee Shop：若晚餐想清淡，可用粥品替代較重口味餐點。</span></div></div>
+    </section>
+    <section class="day-card" id="day-9-6">
+      <div class="day-head">
+        <div>
+          <h2>9/6（日）｜古城主日：必去早餐、寺廟文創、Spa、週日夜市</h2>
+          <p class="base">住宿據點：<span class="place accommodation">舊城區5臥室私人泳池別墅</span> <span class="links"><a href="https://www.airbnb.com.tw/rooms/647625447542645222?unique_share_id=0a16e10e-2e6b-48d4-974e-bdcc157998d0&amp;viralityEntryPoint=1&amp;s=76&amp;source_impression_id=p3_1782222463_P3nkwdLTST-PYQ8G" target="_blank">Airbnb</a> / <a href="https://www.google.com/maps/place/18%C2%B047&#x27;42.4%22N+98%C2%B059&#x27;21.6%22E/@18.7951201,98.9867624,17z/data=!3m1!4b1!4m4!3m3!8m2!3d18.7951201!4d98.9893373!18m1!1e1?entry=ttu&amp;g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">地圖</a></span></p>
+        </div>
+        <div class="route-logic">週日是古城最佳行程日：早上排必去早餐，白天走古城文化點，下午做必去 Spa，傍晚接週日夜市。</div>
+      </div>
+      <h3>主要行程</h3>
+      <table class="schedule"><tbody>
+    <tr>
+      <td class="time">08:30–09:20</td>
+      <td>
+        <div class="event-title">必去早餐：恐龍造型油條 <span class="badge must">必去</span></div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%85%E9%82%81%E6%81%90%E9%BE%8D%E6%B2%B9%E6%A2%9D" target="_blank">清邁恐龍油條</a></div>
+        <div class="descs"><p><strong>清邁恐龍油條</strong>：早餐型小吃，特色是恐龍造型油條，對小孩有記憶點，也能作為早上進入古城行程前的輕量開場；清單標示必去。</p></div>
+        <div class="travel">移動：Airbnb → 早餐店約 10–20 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">10:00–11:20</td>
+      <td>
+        <div class="event-title">古城核心寺廟 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9F%B4%E8%BF%AA%E9%9A%86%E5%AF%BA%20Chiang%20Mai" target="_blank">柴迪隆寺</a></div>
+        <div class="descs"><p><strong>柴迪隆寺</strong>：古城核心寺廟，適合理解蘭納建築與清邁古城脈絡；不是只為拍照，參訪時需注意服裝與禮儀。</p></div>
+        <div class="travel">移動：早餐店 → 古城核心約 10–20 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">11:30–12:30</td>
+      <td>
+        <div class="event-title">藝術與設計空間 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Kalm%E2%80%8B%20Village%E2%80%8B%20Chiang%20Mai%20Chiang%20Mai" target="_blank">Kalm​ Village​ Chiang Mai</a></div>
+        <div class="descs"><p><strong>Kalm​ Village​ Chiang Mai</strong>：古城內藝術、設計與文化展覽空間，可接在寺廟後讓行程從宗教建築轉為文創展覽。</p></div>
+        <div class="travel">移動：柴迪隆寺 → Kalm Village 約 5–15 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">12:40–14:00</td>
+      <td>
+        <div class="event-title">古城泰北家常菜午餐 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=CHUM%20Northern%20Kitchen%20Old%20City%20Chiang%20Mai" target="_blank">CHUM Northern Kitchen @Old City</a></div>
+        <div class="descs"><p><strong>CHUM Northern Kitchen @Old City</strong>：古城內泰北家常菜餐廳，適合第一次嘗試泰北菜；重點是口味易入口與冷氣環境。</p></div>
+        <div class="travel">移動：同古城區，建議步行或短程叫車。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">14:30–16:30</td>
+      <td>
+        <div class="event-title">必去庭園 Spa <span class="badge must">必去</span></div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Makkha%20Health%20%26%20Spa%20Colonial%20Gardens%20Chiang%20Mai" target="_blank">Makkha Health &amp; Spa Chiang Mai (Colonial Gardens)</a></div>
+        <div class="descs"><p><strong>Makkha Health &amp; Spa Chiang Mai (Colonial Gardens)</strong>：庭園式 Spa，重點是環境、完整療程與放鬆節奏；不適合硬塞趕場，建議預約 2 小時以上，清單標示必去。</p></div>
+        <div class="travel">移動：午餐點 → Makkha 約 5–15 分鐘；建議事先預約。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">17:30–20:30</td>
+      <td>
+        <div class="event-title">週日晚間限定市集 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%80%B1%E6%97%A5%E5%A4%9C%E5%B8%82%20Chiang%20Mai" target="_blank">週日夜市</a>、<a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Chiang%20Mai%20Walking%20Street%20Chiang%20Mai" target="_blank">Chiang Mai Walking Street</a></div>
+        <div class="descs"><p><strong>週日夜市</strong>：週日晚間限定的大型市集，沿古城主要街道展開，重點是手作、街頭小吃、紀念品與現場氛圍。</p><p><strong>Chiang Mai Walking Street</strong>：週日夜市相關步行街區，可與週日夜市合併理解；適合安排 17:30 後開始走，避開最晚人潮。</p></div>
+        <div class="travel">移動：Spa → 週日夜市步行/短程叫車；人潮多，建議提早進場。</div>
+      </td>
+    </tr></tbody></table>
+      <h3>分時段備選行程</h3>
+      <div class="alts"><div class="alt"><strong>上午</strong><span>Coconut Market 或 Baan Kang Wat 週日早市：若想補週末市集，可犧牲部分寺廟時間。</span></div>
+<div class="alt"><strong>下午</strong><span>Buak Had Public Park：若孩子不適合久走寺廟，可改成公園放電再接 Spa。</span></div>
+<div class="alt"><strong>晚上</strong><span>COCO MANGO、ChaTraMue：週日夜市人多時，可用甜點或茶飲作短暫休息點。</span></div></div>
+    </section>
+    <section class="day-card" id="day-9-7">
+      <div class="day-head">
+        <div>
+          <h2>9/7（一）｜老城深度與必去米其林晚餐</h2>
+          <p class="base">住宿據點：<span class="place accommodation">舊城區5臥室私人泳池別墅</span> <span class="links"><a href="https://www.airbnb.com.tw/rooms/647625447542645222?unique_share_id=0a16e10e-2e6b-48d4-974e-bdcc157998d0&amp;viralityEntryPoint=1&amp;s=76&amp;source_impression_id=p3_1782222463_P3nkwdLTST-PYQ8G" target="_blank">Airbnb</a> / <a href="https://www.google.com/maps/place/18%C2%B047&#x27;42.4%22N+98%C2%B059&#x27;21.6%22E/@18.7951201,98.9867624,17z/data=!3m1!4b1!4m4!3m3!8m2!3d18.7951201!4d98.9893373!18m1!1e1?entry=ttu&amp;g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">地圖</a></span></p>
+        </div>
+        <div class="route-logic">週一避開 Baan Kang Wat 這類可能週一休息的文創點，改排室內、古城緩衝、公園與正式晚餐。Ekachan 必去米其林放在今晚，節奏較穩。</div>
+      </div>
+      <h3>主要行程</h3>
+      <table class="schedule"><tbody>
+    <tr>
+      <td class="time">09:30–10:30</td>
+      <td>
+        <div class="event-title">輕量早餐與咖啡 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Lot%20of%20Taste%20Chiang%20Mai" target="_blank">Lot of Taste</a></div>
+        <div class="descs"><p><strong>Lot of Taste</strong>：早餐、咖啡與輕食店，適合不想吃重口味早餐時使用；可作為出發前的低壓力集合點。</p></div>
+        <div class="travel">移動：Airbnb → 早餐點約 10–20 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">11:00–12:20</td>
+      <td>
+        <div class="event-title">雨備 / 親子室內景點 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%96%E7%95%8C%E6%98%86%E8%9F%B2%E8%88%87%E8%87%AA%E7%84%B6%E5%A5%87%E8%A7%80%E5%8D%9A%E7%89%A9%E9%A4%A8%20Chiang%20Mai" target="_blank">世界昆蟲與自然奇觀博物館</a></div>
+        <div class="descs"><p><strong>世界昆蟲與自然奇觀博物館</strong>：昆蟲與自然收藏類室內景點，適合親子雨備；小孩接受度通常比純歷史展覽高。</p></div>
+        <div class="travel">移動：早餐點 → 博物館約 10–25 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">12:45–14:00</td>
+      <td>
+        <div class="event-title">米其林標註的在地午餐 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9E%97%E8%80%81%E4%BA%94%20Chiang%20Mai" target="_blank">林老五</a></div>
+        <div class="descs"><p><strong>林老五</strong>：平價泰北料理與在地菜，清單標註米其林，可作為不想正式排套餐時的地方菜選擇。</p></div>
+        <div class="travel">移動：博物館 → 午餐約 15–30 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">15:00–16:00</td>
+      <td>
+        <div class="event-title">古城公園放電與休息 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Buak%20Had%20Public%20Park%20Chiang%20Mai" target="_blank">Buak Had Public Park</a></div>
+        <div class="descs"><p><strong>Buak Had Public Park</strong>：古城西南角公園，可讓孩子放電、短休、補水；適合作為寺廟或餐廳之間的緩衝點。</p></div>
+        <div class="travel">移動：午餐點 → 公園約 10–25 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">16:30–17:30</td>
+      <td>
+        <div class="event-title">短按摩或回 Airbnb 休息 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Calm%20Massage%20and%20Spa%20Inthawarorot%20Chiang%20Mai" target="_blank">Calm Massage and Spa ( Inthawarorot branch )</a></div>
+        <div class="descs"><p><strong>Calm Massage and Spa ( Inthawarorot branch )</strong>：古城按摩水療點，適合步行行程後放鬆；與 Makkha 相比更像可彈性插入的短療程。</p></div>
+        <div class="travel">移動：公園 → 古城按摩約 5–15 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">18:30–20:00</td>
+      <td>
+        <div class="event-title">必去米其林精緻泰菜晚餐 <span class="badge must">必去</span></div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Ekachan%20The%20Wisdom%20of%20Ethnic%20Thai%20Cuisine%20Chiang%20Mai" target="_blank">Ekachan The Wisdom of Ethnic Thai Cuisine</a></div>
+        <div class="descs"><p><strong>Ekachan The Wisdom of Ethnic Thai Cuisine</strong>：以民族與地方風味為主軸的精緻泰菜，適合排成一餐完整體驗，而不是只當一般晚餐；清單寫「必去米其林」。</p></div>
+        <div class="travel">移動：建議從 Airbnb 叫車前往，並事先訂位。</div>
+      </td>
+    </tr></tbody></table>
+      <h3>分時段備選行程</h3>
+      <div class="alts"><div class="alt"><strong>上午</strong><span>清邁國家博物館：若想看城市歷史與蘭納文化，用它替代昆蟲博物館。</span></div>
+<div class="alt"><strong>下午</strong><span>Ziri Massage and Spa：若 Calm 滿位，可改排高評分按摩。</span></div>
+<div class="alt"><strong>晚上</strong><span>La Petita Paella Restaurant：若連續泰菜疲乏，可作異國料理備選，但 Ekachan 是必去，除非已提前完成。</span></div></div>
+    </section>
+    <section class="day-card" id="day-9-8">
+      <div class="day-head">
+        <div>
+          <h2>9/8（二）｜退房日：早餐、補買、機場前緩衝</h2>
+          <p class="base">住宿據點：<span class="place accommodation">舊城區5臥室私人泳池別墅</span> <span class="links"><a href="https://www.airbnb.com.tw/rooms/647625447542645222?unique_share_id=0a16e10e-2e6b-48d4-974e-bdcc157998d0&amp;viralityEntryPoint=1&amp;s=76&amp;source_impression_id=p3_1782222463_P3nkwdLTST-PYQ8G" target="_blank">Airbnb</a> / <a href="https://www.google.com/maps/place/18%C2%B047&#x27;42.4%22N+98%C2%B059&#x27;21.6%22E/@18.7951201,98.9867624,17z/data=!3m1!4b1!4m4!3m3!8m2!3d18.7951201!4d98.9893373!18m1!1e1?entry=ttu&amp;g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">地圖</a></span></p>
+        </div>
+        <div class="route-logic">最後一天不排遠距離景點。以早餐、補買、整理行李與前往機場為核心，避免因退房與交通壓縮造成風險。</div>
+      </div>
+      <h3>主要行程</h3>
+      <table class="schedule"><tbody>
+    <tr>
+      <td class="time">08:30–09:30</td>
+      <td>
+        <div class="event-title">清淡早餐或早午餐 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Gopuek%20Godum%20Chiangmai%20Chiang%20Mai" target="_blank">Gopuek Godum Chiangmai</a></div>
+        <div class="descs"><p><strong>Gopuek Godum Chiangmai</strong>：早餐與早午餐選項，適合想安排清邁式早餐但不想過度正式用餐時。</p></div>
+        <div class="travel">移動：Airbnb → 早餐點約 10–20 分鐘。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">10:00–11:00</td>
+      <td>
+        <div class="event-title">飲品 / 甜點 / 補買 </div>
+        <div class="event-places"><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=ChaTraMue%20Chiang%20Mai" target="_blank">ChaTraMue</a>、<a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=COCO%20MANGO%20Chiang%20Mai" target="_blank">COCO MANGO</a></div>
+        <div class="descs"><p><strong>ChaTraMue</strong>：泰式茶飲外帶點，適合在商場或移動前快速補飲品。</p><p><strong>COCO MANGO</strong>：椰奶冰淇淋、芒果與糯米甜點，適合午後降溫與甜點休息。</p></div>
+        <div class="travel">移動：依當天動線選古城或商場分店，避免繞路。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">11:00–12:00</td>
+      <td>
+        <div class="event-title">回 Airbnb 整理行李與退房 </div>
+        <div class="event-places"><span class="place accommodation">舊城區5臥室私人泳池別墅</span> <span class="links"><a href="https://www.airbnb.com.tw/rooms/647625447542645222?unique_share_id=0a16e10e-2e6b-48d4-974e-bdcc157998d0&amp;viralityEntryPoint=1&amp;s=76&amp;source_impression_id=p3_1782222463_P3nkwdLTST-PYQ8G" target="_blank">Airbnb</a> / <a href="https://www.google.com/maps/place/18%C2%B047&#x27;42.4%22N+98%C2%B059&#x27;21.6%22E/@18.7951201,98.9867624,17z/data=!3m1!4b1!4m4!3m3!8m2!3d18.7951201!4d98.9893373!18m1!1e1?entry=ttu&amp;g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">地圖</a></span></div>
+        <div class="descs"><p><strong>舊城區5臥室私人泳池別墅</strong>：9/5–9/8 住宿據點；文字檔提供 Airbnb 連結與舊城北側座標，適合銜接古城、北門、週日夜市與老城按摩行程。</p></div>
+        <div class="travel">移動：保留至少 60 分鐘整理、叫車與確認遺漏物。</div>
+      </td>
+    </tr>
+    <tr>
+      <td class="time">依航班時間</td>
+      <td>
+        <div class="event-title">前往清邁機場 </div>
+        <div class="event-places"><span class="muted">依航班與退房時間調整</span></div>
+        <div class="descs"></div>
+        <div class="travel">移動：舊城北側 → 清邁機場約 15–30 分鐘；尖峰或雨天請多抓緩衝。</div>
+      </td>
+    </tr></tbody></table>
+      <h3>分時段備選行程</h3>
+      <div class="alts"><div class="alt"><strong>上午</strong><span>Nai To Congee Shop：若想吃清淡，改用粥品早餐。</span></div>
+<div class="alt"><strong>下午 / 晚班機</strong><span>瓦落落市場、Herb Basics：只適合行李已整理好且航班時間足夠時。</span></div>
+<div class="alt"><strong>雨天</strong><span>直接留在 Airbnb 或找附近按摩，不建議最後一天新增遠點。</span></div></div>
+    </section>
+
+  <h2 class="section-title">地點簡述索引</h2>
+  <div class="grid place-index">
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Baan%20Kang%20Wat%20Chiang%20Mai" target="_blank">Baan Kang Wat</a></h4>
+      <p>手作工藝、設計小店與文創聚落，適合慢逛、拍照與看工作室；比單純商場更有清邁文創感。</p>
+      <small>工芸・工房｜評分 4.5 / 5｜備註：關鍵字備註：工芸・工房、熱門地點、文創</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Bath%26Bloom%20Maya%20Lifestyle%20Shopping%20Center%20Chiang%20Mai" target="_blank">Bath&amp;Bloom Maya Lifestyle Shopping Center</a></h4>
+      <p>香氛與身體保養品採買點；清單明確標示「我要買茉莉精油、必去」，安排在入住尼曼區後最順路。</p>
+      <small>商店｜備註：我要買茉莉精油！；必去</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Buak%20Had%20Public%20Park%20Chiang%20Mai" target="_blank">Buak Had Public Park</a></h4>
+      <p>古城西南角公園，可讓孩子放電、短休、補水；適合作為寺廟或餐廳之間的緩衝點。</p>
+      <small>公園 / 親子景點｜備註：新增候選地點；古城西南角公園</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=CHUM%20Northern%20Kitchen%20Old%20City%20Chiang%20Mai" target="_blank">CHUM Northern Kitchen @Old City</a></h4>
+      <p>古城內泰北家常菜餐廳，適合第一次嘗試泰北菜；重點是口味易入口與冷氣環境。</p>
+      <small>餐廳 / 泰北料理｜評分 4.6 / 5｜備註：無；依評論簡述：主打道地泰北家常味，價格親民、份量適中、口味較容易入口，古城分店有冷氣但座位不多。</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=COCO%20MANGO%20Chiang%20Mai" target="_blank">COCO MANGO</a></h4>
+      <p>椰奶冰淇淋、芒果與糯米甜點，適合午後降溫與甜點休息。</p>
+      <small>冰淇淋店｜評分 4.7 / 5｜備註：無；依評論簡述：椰奶冰淇淋搭配芒果與糯米很受歡迎，口感清爽，亦有適合純素或乳糖不耐者的選擇。</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Calm%20Massage%20and%20Spa%20Inthawarorot%20Chiang%20Mai" target="_blank">Calm Massage and Spa ( Inthawarorot branch )</a></h4>
+      <p>古城按摩水療點，適合步行行程後放鬆；與 Makkha 相比更像可彈性插入的短療程。</p>
+      <small>按摩水療｜評分 4.8 / 5｜備註：豪綺</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=ChaTraMue%20Chiang%20Mai" target="_blank">ChaTraMue</a></h4>
+      <p>泰式茶飲外帶點，適合在商場或移動前快速補飲品。</p>
+      <small>茶藝館 / 飲料店｜評分 4.2 / 5｜備註：豪綺</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Chiang%20Mai%20Walking%20Street%20Chiang%20Mai" target="_blank">Chiang Mai Walking Street</a></h4>
+      <p>週日夜市相關步行街區，可與週日夜市合併理解；適合安排 17:30 後開始走，避開最晚人潮。</p>
+      <small>旅遊景點｜評分 4.6 / 5｜備註：關鍵字備註：旅遊景點、市集、購物</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Chom%20Cafe%20and%20Restaurant%20Chiang%20Mai" target="_blank">Chom Cafe and Restaurant</a></h4>
+      <p>庭園造景型餐廳，可把午餐、拍照、親子休息整合在一起；適合西南側行程。</p>
+      <small>泰國菜｜評分 4.3 / 5｜備註：關鍵字備註：泰國菜、付費消費、熱門地點、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Coconut%20Market%20Chiang%20Mai" target="_blank">Coconut Market</a></h4>
+      <p>椰林背景的早上市集，適合拍照、輕食與短暫散步；週末早上較適合，不建議下午才去。</p>
+      <small>旅遊景點｜評分 4.5 / 5｜備註：關鍵字備註：旅遊景點、熱門地點、市集、購物</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Ekachan%20The%20Wisdom%20of%20Ethnic%20Thai%20Cuisine%20Chiang%20Mai" target="_blank">Ekachan The Wisdom of Ethnic Thai Cuisine</a></h4>
+      <p>以民族與地方風味為主軸的精緻泰菜，適合排成一餐完整體驗，而不是只當一般晚餐；清單寫「必去米其林」。</p>
+      <small>泰國菜｜評分 4.4 / 5｜備註：豪綺必去米其林</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=For%20the%20Good%20Times%20Chiang%20Mai" target="_blank">For the Good Times</a></h4>
+      <p>近市區的大象主題咖啡館，適合想要動物互動但不想拉遠路程時作半日備選。</p>
+      <small>餐廳 / 大象咖啡館｜評分 4.5 / 5｜備註：無；依評論簡述：距市區約半小時的大象咖啡館，門票約 150 泰銖，可選飼料餵大象或兌換飲品，並有機會看到大象在水池活動。</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=GINGER%20FARM%20kitchen%20at%20ONENIMMAN%20Chiangmai%20Chiang%20Mai" target="_blank">GINGER FARM kitchen at ONENIMMAN Chiangmai</a></h4>
+      <p>位於尼曼一號的泰式餐廳，適合第一天不用遠距離移動，並把用餐與商圈散步合併。</p>
+      <small>餐廳｜評分 4.3 / 5｜備註：關鍵字備註：餐廳、付費消費、熱門地點、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Gopuek%20Godum%20Chiangmai%20Chiang%20Mai" target="_blank">Gopuek Godum Chiangmai</a></h4>
+      <p>早餐與早午餐選項，適合想安排清邁式早餐但不想過度正式用餐時。</p>
+      <small>早餐｜評分 4.1 / 5｜備註：關鍵字備註：早餐、付費消費、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Herb%20Basics%20Chiang%20Mai" target="_blank">Herb Basics</a></h4>
+      <p>精油與芳療用品店，可作為 Bath&amp;Bloom 若缺貨或想比價時的備選採買點。</p>
+      <small>香薰療法用品店｜評分 4.3 / 5｜備註：厲害精油</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Jing%20Jai%20Market%20Chiang%20Mai%20Chiang%20Mai" target="_blank">Jing Jai Market Chiang Mai</a></h4>
+      <p>週末早上市集與生活風格聚落，適合買手作、農產、咖啡與簡餐；安排在週六換住宿前較順。</p>
+      <small>街市｜評分 4.5 / 5｜備註：關鍵字備註：街市、熱門地點、市集、購物</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Joost%20Smoothies%20drink%20healthy%20Chiang%20Mai" target="_blank">Joost Smoothies drink healthy</a></h4>
+      <p>水果冰沙與果昔店，適合炎熱時段補水與補水果，尤其可替代甜膩飲料。</p>
+      <small>果實園 / 果昔店｜評分 4.6 / 5｜備註：無；依評論簡述：新鮮水果用量足、果昔濃郁，季節限定山竹冰沙是常見推薦品項。</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Kalm%E2%80%8B%20Village%E2%80%8B%20Chiang%20Mai%20Chiang%20Mai" target="_blank">Kalm​ Village​ Chiang Mai</a></h4>
+      <p>古城內藝術、設計與文化展覽空間，可接在寺廟後讓行程從宗教建築轉為文創展覽。</p>
+      <small>藝術中心｜評分 4.8 / 5｜備註：關鍵字備註：藝術中心、高評分、文創</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Khao%20Soi%20Maesai%20Chiang%20Mai" target="_blank">Khao Soi Maesai</a></h4>
+      <p>清邁咖哩麵名店，適合在尼曼轉移到舊城前補上在地麵食；重點是地方代表性與高評論量。</p>
+      <small>麵店｜評分 4.5 / 5｜備註：米其林咖喱麵</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Kuakai%20Nimman%20Chiang%20Mai" target="_blank">Kuakai Nimman</a></h4>
+      <p>尼曼區人氣餐廳，可作為抵達日晚餐或備選午餐；重點是位置便利，降低第一天交通與等候成本。</p>
+      <small>餐廳｜評分 4.2 / 5｜備註：關鍵字備註：餐廳、付費消費、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Petita%20Paella%20Restaurant%20Chiang%20Mai" target="_blank">La Petita Paella Restaurant</a></h4>
+      <p>較高價位異國料理，適合想從泰菜切換口味時做晚餐備選，不建議排在必去泰菜同日。</p>
+      <small>餐廳｜評分 4.9 / 5｜備註：關鍵字備註：餐廳、付費消費、高評分、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Lenmaii%20Playground%20%26%20Cafe%20Chiang%20Mai" target="_blank">Lenmaii Playground &amp; Cafe</a></h4>
+      <p>親子咖啡與遊戲空間，評分高，適合午後保留體力與等待下一段行程。</p>
+      <small>兒童咖啡廳｜評分 4.8 / 5｜備註：關鍵字備註：兒童咖啡廳、付費消費、高評分、親子、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Lot%20of%20Taste%20Chiang%20Mai" target="_blank">Lot of Taste</a></h4>
+      <p>早餐、咖啡與輕食店，適合不想吃重口味早餐時使用；可作為出發前的低壓力集合點。</p>
+      <small>咖啡店｜評分 4.5 / 5｜備註：豪綺</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Makkha%20Health%20%26%20Spa%20Colonial%20Gardens%20Chiang%20Mai" target="_blank">Makkha Health &amp; Spa Chiang Mai (Colonial Gardens)</a></h4>
+      <p>庭園式 Spa，重點是環境、完整療程與放鬆節奏；不適合硬塞趕場，建議預約 2 小時以上，清單標示必去。</p>
+      <small>水療中心｜評分 4.8 / 5｜備註：豪綺想去；必去</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Moose%20Hotel%20Nimman%20Chiang%20Mai" target="_blank">Moose Hotel Nimman</a></h4>
+      <p>尼曼區住宿據點，適合銜接 MAYA、尼曼一號、咖啡店、按摩與晚餐；前兩晚以此為放射狀移動中心。</p>
+      <small>4 星級飯店｜評分 4.4 / 5｜備註：9/3-5住宿</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Nai%20To%20Congee%20Shop%20Chiang%20Mai" target="_blank">Nai To Congee Shop</a></h4>
+      <p>粥品型早餐或宵夜選項，適合小孩或長輩需要較清淡餐點時替換重口味泰菜。</p>
+      <small>粥餐廳｜評分 4.5 / 5｜備註：關鍵字備註：粥餐廳、付費消費、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=No.39%20Cafe%20Chiang%20Mai" target="_blank">No.39 Cafe</a></h4>
+      <p>湖畔與森林感景觀咖啡，適合在西側文創行程中當休息點；重點是環境與拍照，不是以餐食品質為核心。</p>
+      <small>咖啡店｜評分 3.9 / 5｜備註：豪綺</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Petit%20Jardin%20Caf%C3%A9%20et%20Bistro%20Chiang%20Mai" target="_blank">Petit Jardin Café et Bistro</a></h4>
+      <p>餐廳與咖啡型休息點，適合需要安靜、較舒適用餐環境時替換熱門店。</p>
+      <small>餐廳｜評分 4.9 / 5｜備註：關鍵字備註：餐廳、付費消費、高評分、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Relax%20Express%20Chiang%20Mai" target="_blank">Relax Express</a></h4>
+      <p>尼曼區高評分按摩點，適合抵達日或長途移動後安排足部放鬆，不建議放在正式 Spa 同一天。</p>
+      <small>健康水療｜評分 4.8 / 5｜備註：不錯按摩店</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Roti%20Pa%20Dae%20Chiang%20Mai" target="_blank">Roti Pa Dae</a></h4>
+      <p>香蕉煎餅與街邊甜點型小吃，適合排在晚餐後或市集散步後作為短停；清單標示必去。</p>
+      <small>點心｜評分 4.2 / 5｜備註：超厲害香蕉煎餅；必去</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=The%20North%20Gate%20Jazz%20Co-Op%20Chiang%20Mai" target="_blank">The North Gate Jazz Co-Op</a></h4>
+      <p>北門爵士現場音樂空間，適合大人晚上短暫體驗清邁夜生活；若孩子已累則直接回住宿。</p>
+      <small>爵士｜評分 4.7 / 5｜備註：關鍵字備註：爵士、付費消費、高評分、熱門地點</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Tiger%20Kingdom%20Chiang%20Mai" target="_blank">Tiger Kingdom</a></h4>
+      <p>老虎觀察與近距離互動型景點，適合排成 9/5 上午的家庭記憶點；現場依年齡、身高與園區規定選擇適合方案。</p>
+      <small>旅遊景點｜評分 4.0 / 5｜備註：關鍵字備註：旅遊景點、熱門地點</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=White%20Market%20Chiang%20Mai" target="_blank">White Market</a></h4>
+      <p>市集型購物點，可作為週末市場之外的輕量逛街備選。</p>
+      <small>街市｜評分 4.4 / 5｜備註：關鍵字備註：街市、市集、購物</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Wooden%20Ville%20Kids%20Caf%C3%A9%20Chiang%20Mai" target="_blank">Wooden Ville Kids Café</a></h4>
+      <p>兒童咖啡廳，適合讓小孩放電，降低大人連續逛店的疲勞；可用來替代較靜態的咖啡行程。</p>
+      <small>兒童咖啡廳｜評分 4.6 / 5｜備註：關鍵字備註：兒童咖啡廳、付費消費、親子、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Ziri%20Massage%20and%20Spa%20Chiang%20Mai" target="_blank">Ziri Massage and Spa</a></h4>
+      <p>高評分按摩水療，適合足部或全身放鬆；可作為 Makkha 滿位時的備選。</p>
+      <small>按摩水療｜評分 5.0 / 5｜備註：豪綺</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%AB%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%9C%E0%B8%B6%E0%B9%89%E0%B8%87%20%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B9%88%E0%B8%AD%E0%B8%A2%20Chiang%20Mai" target="_blank">หวายน้ำผึ้ง ช้างม่อย</a></h4>
+      <p>藤編家具與工藝品店，適合與瓦落落市場、昌莫伊區串成採買路線；重點是材料與工藝風格。</p>
+      <small>藤製傢俱店｜評分 3.9 / 5｜備註：關鍵字備註：藤製傢俱店</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%96%E7%95%8C%E6%98%86%E8%9F%B2%E8%88%87%E8%87%AA%E7%84%B6%E5%A5%87%E8%A7%80%E5%8D%9A%E7%89%A9%E9%A4%A8%20Chiang%20Mai" target="_blank">世界昆蟲與自然奇觀博物館</a></h4>
+      <p>昆蟲與自然收藏類室內景點，適合親子雨備；小孩接受度通常比純歷史展覽高。</p>
+      <small>博物館 / 親子景點｜備註：新增候選地點</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%BC%E6%9B%BC%E4%B8%80%E8%99%9F%20Chiang%20Mai" target="_blank">尼曼一號</a></h4>
+      <p>尼曼區商場與開放式街區，可串連餐廳、拍照、飲料、逛街；適合作為剛抵達時的低壓力行程。</p>
+      <small>商場｜評分 4.5 / 5｜備註：關鍵字備註：商場、熱門地點</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9E%97%E8%80%81%E4%BA%94%20Chiang%20Mai" target="_blank">林老五</a></h4>
+      <p>平價泰北料理與在地菜，清單標註米其林，可作為不想正式排套餐時的地方菜選擇。</p>
+      <small>亞洲料理 / 泰北料理｜評分 4.4 / 5｜備註：米其林</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9F%B4%E8%BF%AA%E9%9A%86%E5%AF%BA%20Chiang%20Mai" target="_blank">柴迪隆寺</a></h4>
+      <p>古城核心寺廟，適合理解蘭納建築與清邁古城脈絡；不是只為拍照，參訪時需注意服裝與禮儀。</p>
+      <small>寺廟｜評分 4.7 / 5｜備註：關鍵字備註：寺廟、高評分、熱門地點、文化、建築</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%85%E9%82%81%E5%9C%8B%E5%AE%B6%E5%8D%9A%E7%89%A9%E9%A4%A8%20Chiang%20Mai" target="_blank">清邁國家博物館</a></h4>
+      <p>蘭納歷史與城市脈絡室內景點，適合雨天或想把寺廟背景補完整時安排。</p>
+      <small>博物館 / 文化景點｜備註：新增候選地點</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%85%E9%82%81%E5%A4%9C%E9%96%93%E5%8B%95%E7%89%A9%E5%9C%92%20Chiang%20Mai" target="_blank">清邁夜間動物園</a></h4>
+      <p>夜間動物觀賞型親子景點，適合排在 9/4 晚上；可搭配遊園車與動物展示，重點是讓小孩有動物體驗。</p>
+      <small>動物園｜評分 4.3 / 5｜備註：關鍵字備註：動物園、熱門地點</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%85%E9%82%81%E6%81%90%E9%BE%8D%E6%B2%B9%E6%A2%9D" target="_blank">清邁恐龍油條</a></h4>
+      <p>早餐型小吃，特色是恐龍造型油條，對小孩有記憶點，也能作為早上進入古城行程前的輕量開場；清單標示必去。</p>
+      <small>餐廳 / 早餐小吃｜評分 4.0 / 5｜備註：豪綺；必去</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%83%A4%E5%B1%B1%E5%B0%BC%E6%9B%BC%20%E6%B3%B0%E5%8C%97%E5%92%96%E5%93%A9%E9%BA%B5%20Chiang%20Mai" target="_blank">烤山尼曼 泰北咖哩麵</a></h4>
+      <p>尼曼區泰北咖哩麵選項，可讓第一天或離開尼曼前補上清邁代表性麵食。</p>
+      <small>泰國菜｜評分 4.2 / 5｜備註：關鍵字備註：泰國菜、付費消費、熱門地點、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%93%A6%E8%90%BD%E8%90%BD%E5%B8%82%E5%A0%B4%20Chiang%20Mai" target="_blank">瓦落落市場</a></h4>
+      <p>老城東側在地市場，可看伴手禮、乾貨、花市與日常採買；適合想看城市生活而非只逛觀光商場。</p>
+      <small>小吃攤｜評分 4.5 / 5｜備註：關鍵字備註：小吃攤、付費消費、市集、購物、美食</small>
+    </article>
+    <article class="place-card">
+      <h4><span class="place accommodation">舊城區5臥室私人泳池別墅</span> <span class="links"><a href="https://www.airbnb.com.tw/rooms/647625447542645222?unique_share_id=0a16e10e-2e6b-48d4-974e-bdcc157998d0&amp;viralityEntryPoint=1&amp;s=76&amp;source_impression_id=p3_1782222463_P3nkwdLTST-PYQ8G" target="_blank">Airbnb</a> / <a href="https://www.google.com/maps/place/18%C2%B047&#x27;42.4%22N+98%C2%B059&#x27;21.6%22E/@18.7951201,98.9867624,17z/data=!3m1!4b1!4m4!3m3!8m2!3d18.7951201!4d98.9893373!18m1!1e1?entry=ttu&amp;g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">地圖</a></span></h4>
+      <p>9/5–9/8 住宿據點；文字檔提供 Airbnb 連結與舊城北側座標，適合銜接古城、北門、週日夜市與老城按摩行程。</p>
+      <small></small>
+    </article>
+    <article class="place-card">
+      <h4><a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%80%B1%E6%97%A5%E5%A4%9C%E5%B8%82%20Chiang%20Mai" target="_blank">週日夜市</a></h4>
+      <p>週日晚間限定的大型市集，沿古城主要街道展開，重點是手作、街頭小吃、紀念品與現場氛圍。</p>
+      <small>夜市｜評分 4.5 / 5｜備註：關鍵字備註：夜市、市集、購物</small>
+    </article></div>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>資料來源：</strong>清邁地點 GPT 資料 MD、918跟19住宿.txt。住宿 2 的名稱由 Airbnb 連結補正，地圖座標來自文字檔 Google Maps 連結。</p>
+    <p class="warn">出發前請重新確認：營業時間、休息日、門票、訂位、Spa 預約、兒童咖啡廳低消與當日交通時間。</p>
+  </div>
+</footer>
+</body>
+</html>
